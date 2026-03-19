@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #74b814;
+  --color-accent: #fcc419;
+  --color-accent-yellow: #f9d423;
+  --color-background-light: #fcfdfa;
+  --color-background-dark: #1a2111;
+  --color-neutral-soft: #f1f5eb;
+  --color-text-main: #2d3426;
+  --color-olive-dark: #3d4b2d;
+  --color-olive-light: #e9f0e1;
+  --color-warm-yellow: #fbc02d;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-sans: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+
+  --radius-DEFAULT: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-background-light text-text-main dark:bg-background-dark dark:text-slate-100;
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.fill-icon {
+  font-variation-settings: 'FILL' 1;
+}
+
+.pet-card-gradient {
+  background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 40%, rgba(0,0,0,0) 100%);
+}
+
+.action-blur {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.1);
+}
